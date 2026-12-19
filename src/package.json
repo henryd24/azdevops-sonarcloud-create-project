@@ -18,13 +18,13 @@
     "azure-pipelines-task-lib": "^5.283.3"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.17",
+    "@babel/core": "^7.29.19",
     "@babel/preset-env": "^7.29.17",
     "@babel/preset-typescript": "^7.29.17",
     "@types/jest": "^30.0.0",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/q": "^1.5.8",
-    "@vercel/ncc": "^0.45.0",
+    "@vercel/ncc": "^0.45.1",
     "babel-jest": "^30.5.2",
     "jest": "^30.5.2",
     "jest-fetch-mock": "^4.2.0",
